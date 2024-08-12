@@ -64,8 +64,12 @@ Welcome to the 7376221CS299_22AM0XG wiki!
 ## docker restart d06fe287aba8f59c7f877b8498a128e38987d46f0a2712dec8a77f4a6f185ea8(to restart the container)
 ![image](https://github.com/user-attachments/assets/3e3bead0-0ced-4c3a-8932-66d068adcbda)
 
-## docker run -itd -p 80:80 nginx
+## docker run -itd -p 80:80 nginx( to run the container in theport 
 ![image](https://github.com/user-attachments/assets/b6708a97-b2fd-47d3-8d57-8cdd8fd5db39)
+
+ ## Ran the flask application using py app.py andprint the name and roll no. in the route localhost:5000/getdetails
+![image](https://github.com/user-attachments/assets/60e4fcaa-eca6-4d67-b222-8bd210bdd8da)
+
 
 
 
