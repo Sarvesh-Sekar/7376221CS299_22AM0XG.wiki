@@ -51,6 +51,25 @@ Welcome to the 7376221CS299_22AM0XG wiki!
 
  ## docker rm (command to remove the container)
 
+## docker run -itd nginx(command to create container)
+-i - interactive(should communicate)
+-d - detached(run in the background)
+-t - teletypewriter
+
+![image](https://github.com/user-attachments/assets/32c2814d-4c1f-421e-9950-d41c3ad6d8a4)
+
+## docker stop d06fe287aba8f59c7f877b8498a128e38987d46f0a2712dec8a77f4a6f185ea8( to stop the running container)
+![image](https://github.com/user-attachments/assets/573e048d-95ca-400c-aaf6-7dd1fd34c13b)
+
+## docker restart d06fe287aba8f59c7f877b8498a128e38987d46f0a2712dec8a77f4a6f185ea8(to restart the container)
+![image](https://github.com/user-attachments/assets/3e3bead0-0ced-4c3a-8932-66d068adcbda)
+
+## docker run -itd -p 80:80 nginx
+![image](https://github.com/user-attachments/assets/b6708a97-b2fd-47d3-8d57-8cdd8fd5db39)
+
+
+
+
 
 
 
