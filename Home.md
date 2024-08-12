@@ -68,7 +68,17 @@ Welcome to the 7376221CS299_22AM0XG wiki!
 ![image](https://github.com/user-attachments/assets/b6708a97-b2fd-47d3-8d57-8cdd8fd5db39)
 
  ## Ran the flask application using py app.py andprint the name and roll no. in the route localhost:5000/getdetails
+![image](https://github.com/user-attachments/assets/b83212ea-eee0-4005-833b-b4bee3790c38)
+
 ![image](https://github.com/user-attachments/assets/60e4fcaa-eca6-4d67-b222-8bd210bdd8da)
+
+## docker build -t sarveshsekar11/flash-hi(command used to build the Dockerfile and make it an image)
+![image](https://github.com/user-attachments/assets/fdedd617-33e8-43f1-b9ea-d16e1c0e742d)
+
+## docker push sarveshsekar11/flask-hi:latest(command to push the docker image to the DockerHub)
+
+![image](https://github.com/user-attachments/assets/255b1f23-f470-4253-b8ad-c35176b915bd)
+
 
 
 
