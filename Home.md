@@ -11,14 +11,16 @@ Step 3 : Installed VS Code and made a check on the availability of the python in
 ![image](https://github.com/user-attachments/assets/69b94275-d8f6-46ac-a067-bcb7250d41e6)
 
 Step 4 : Installed flask in gitbash and wrote a simple flask application
+![image](https://github.com/user-attachments/assets/5301bb97-bc63-4add-bbe7-9ab695d9d838)
 
-Step 5 : Ran Docker LLI commands
 
-# docker --version
+Step 5 : Ran Docker CLI commands
+
+# docker --version(to check the version of the docker which shows Client and Server)
 
 ![image](https://github.com/user-attachments/assets/3667bc8e-0829-492f-a811-04a73b96db22)
 
-# docker info
+# docker info(
 
 ![image](https://github.com/user-attachments/assets/2c86b8f3-f7d2-4bc6-bc09-b5711ce2ca86)
 
@@ -38,6 +40,17 @@ Step 5 : Ran Docker LLI commands
 
 # docker pull nginx (command to pull a docker image)
 ![image](https://github.com/user-attachments/assets/c252e2a8-ac21-4557-854a-3fedcd91e22c)
+
+# docker rmi sample/demo( command to remove the images)
+![image](https://github.com/user-attachments/assets/5c4f2082-26e5-4cbb-9412-715847fee8e9)
+
+# docker ps (to list the containers)
+
+#docker ps -a
+![image](https://github.com/user-attachments/assets/395ad148-0fca-4ebb-acc1-247ec2255f89)
+
+# docker rm (command to remove the container)
+
 
 
 
