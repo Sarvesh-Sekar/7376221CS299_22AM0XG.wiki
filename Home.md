@@ -1,55 +1,55 @@
 Welcome to the 7376221CS299_22AM0XG wiki!
 
-Step 1 : Created Accounts in DockerHub,LinkedIn ,GitHub etc.
+# Step 1 : Created Accounts in DockerHub,LinkedIn ,GitHub etc.
 
-Step 2 : Install Docker Desktop and made a sign in. This  is the snapshot of  the Docker Desktop
+# Step 2 : Install Docker Desktop and made a sign in. This  is the snapshot of  the Docker Desktop
 
 
 ![image](https://github.com/user-attachments/assets/da2c01d0-29fb-4749-889d-e0b2f17ff89e)
 
-Step 3 : Installed VS Code and made a check on the availability of the python in the Laptop. Checked the existence of python using python --version.
-![image](https://github.com/user-attachments/assets/69b94275-d8f6-46ac-a067-bcb7250d41e6)
+# Step 3 : Installed VS Code and made a check on the availability of the python in the Laptop. Checked the existence of python using python --version.
+ ![image](https://github.com/user-attachments/assets/69b94275-d8f6-46ac-a067-bcb7250d41e6)
 
-Step 4 : Installed flask in gitbash and wrote a simple flask application
+# Step 4 : Installed flask in gitbash and wrote a simple flask application
 ![image](https://github.com/user-attachments/assets/5301bb97-bc63-4add-bbe7-9ab695d9d838)
 
 
-Step 5 : Ran Docker CLI commands
+# Step 5 : Ran Docker CLI commands
 
-# docker --version(to check the version of the docker which shows Client and Server)
+##  docker --version(to check the version of the docker which shows Client and Server)
 
 ![image](https://github.com/user-attachments/assets/3667bc8e-0829-492f-a811-04a73b96db22)
 
-# docker info(
+ ## docker info( to get info about docker desktop)
 
 ![image](https://github.com/user-attachments/assets/2c86b8f3-f7d2-4bc6-bc09-b5711ce2ca86)
 
-# docker --help
+ ## docker --help
 
 ![image](https://github.com/user-attachments/assets/a638a5ec-2373-4e67-8ad4-8388048eeb73)
 
-# docker login
-# docker logout
+ ## docker login
+##  docker logout
 ![image](https://github.com/user-attachments/assets/cf93bf8e-cf1f-490f-80f4-95ec51dcb43d)
 
-# docker search nginix
+ ## docker search nginix
 ![image](https://github.com/user-attachments/assets/faa721ce-0735-4ab7-8290-82e5a0709c26)
 
-# docker images(for finding the images that present in docker)
+ ## docker images(for finding the images that present in docker)
 ![image](https://github.com/user-attachments/assets/2b2bd42d-1aec-4173-adc8-f06ff0b57485)
 
-# docker pull nginx (command to pull a docker image)
+ ## docker pull nginx (command to pull a docker image)
 ![image](https://github.com/user-attachments/assets/c252e2a8-ac21-4557-854a-3fedcd91e22c)
 
-# docker rmi sample/demo( command to remove the images)
+ ## docker rmi sample/demo( command to remove the images)
 ![image](https://github.com/user-attachments/assets/5c4f2082-26e5-4cbb-9412-715847fee8e9)
 
-# docker ps (to list the containers)
+ ## docker ps (to list the containers)
 
-#docker ps -a
+## docker ps -a
 ![image](https://github.com/user-attachments/assets/395ad148-0fca-4ebb-acc1-247ec2255f89)
 
-# docker rm (command to remove the container)
+ ## docker rm (command to remove the container)
 
 
 
