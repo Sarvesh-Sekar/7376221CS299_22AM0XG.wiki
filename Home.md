@@ -16,55 +16,55 @@ Welcome to the 7376221CS299_22AM0XG wiki!
 
 # Step 5 : Ran Docker CLI commands
 
-##  docker --version(to check the version of the docker which shows Client and Server)
+##  1.docker --version(to check the version of the docker which shows Client and Server)
 
 ![image](https://github.com/user-attachments/assets/3667bc8e-0829-492f-a811-04a73b96db22)
 
- ## docker info( to get info about docker desktop)
+ ## 2.docker info( to get info about docker desktop)
 
 ![image](https://github.com/user-attachments/assets/2c86b8f3-f7d2-4bc6-bc09-b5711ce2ca86)
 
- ## docker --help
+ ## 3.docker --help
 
 ![image](https://github.com/user-attachments/assets/a638a5ec-2373-4e67-8ad4-8388048eeb73)
 
- ## docker login
-##  docker logout
+ ## 4.docker login
+##  5 .docker logout
 ![image](https://github.com/user-attachments/assets/cf93bf8e-cf1f-490f-80f4-95ec51dcb43d)
 
- ## docker search nginix
+ ## 6.docker search nginix
 ![image](https://github.com/user-attachments/assets/faa721ce-0735-4ab7-8290-82e5a0709c26)
 
- ## docker images(for finding the images that present in docker)
+ ## 7.docker images(for finding the images that present in docker)
 ![image](https://github.com/user-attachments/assets/2b2bd42d-1aec-4173-adc8-f06ff0b57485)
 
- ## docker pull nginx (command to pull a docker image)
+ ## 8.docker pull nginx (command to pull a docker image)
 ![image](https://github.com/user-attachments/assets/c252e2a8-ac21-4557-854a-3fedcd91e22c)
 
- ## docker rmi sample/demo( command to remove the images)
+ ## 9.docker rmi sample/demo( command to remove the images)
 ![image](https://github.com/user-attachments/assets/5c4f2082-26e5-4cbb-9412-715847fee8e9)
 
- ## docker ps (to list the containers)
+ ## 10.docker ps (to list the containers)
 
-## docker ps -a
+## 11.docker ps -a
 ![image](https://github.com/user-attachments/assets/395ad148-0fca-4ebb-acc1-247ec2255f89)
 
- ## docker rm (command to remove the container)
+ ## 12.docker rm (command to remove the container)
 
-## docker run -itd nginx(command to create container)
+## 13.docker run -itd nginx(command to create container)
 -i - interactive(should communicate)
 -d - detached(run in the background)
 -t - teletypewriter
 
 ![image](https://github.com/user-attachments/assets/32c2814d-4c1f-421e-9950-d41c3ad6d8a4)
 
-## docker stop d06fe287aba8f59c7f877b8498a128e38987d46f0a2712dec8a77f4a6f185ea8( to stop the running container)
+## 14.docker stop d06fe287aba8f59c7f877b8498a128e38987d46f0a2712dec8a77f4a6f185ea8( to stop the running container)
 ![image](https://github.com/user-attachments/assets/573e048d-95ca-400c-aaf6-7dd1fd34c13b)
 
-## docker restart d06fe287aba8f59c7f877b8498a128e38987d46f0a2712dec8a77f4a6f185ea8(to restart the container)
+## 15.docker restart d06fe287aba8f59c7f877b8498a128e38987d46f0a2712dec8a77f4a6f185ea8(to restart the container)
 ![image](https://github.com/user-attachments/assets/3e3bead0-0ced-4c3a-8932-66d068adcbda)
 
-## docker run -itd -p 80:80 nginx( to run the container in theport 
+## 16.docker run -itd -p 80:80 nginx( to run the container in theport 
 ![image](https://github.com/user-attachments/assets/b6708a97-b2fd-47d3-8d57-8cdd8fd5db39)
 
  ## Ran the flask application using py app.py andprint the name and roll no. in the route localhost:5000/getdetails
@@ -72,15 +72,34 @@ Welcome to the 7376221CS299_22AM0XG wiki!
 
 ![image](https://github.com/user-attachments/assets/60e4fcaa-eca6-4d67-b222-8bd210bdd8da)
 
-## docker build -t sarveshsekar11/flash-hi(command used to build the Dockerfile and make it an image)
+## 17.docker build -t sarveshsekar11/flash-hi(command used to build the Dockerfile and make it an image)
 ![image](https://github.com/user-attachments/assets/fdedd617-33e8-43f1-b9ea-d16e1c0e742d)
 
-## docker push sarveshsekar11/flask-hi:latest(command to push the docker image to the DockerHub)
+## 18.docker push sarveshsekar11/flask-hi:latest(command to push the docker image to the DockerHub)
 
 ![image](https://github.com/user-attachments/assets/255b1f23-f470-4253-b8ad-c35176b915bd)
 ![image](https://github.com/user-attachments/assets/9bf8d041-c9ff-40c9-bd65-5a93a2005698)
 
 
+## 19.docker inspect ashwinnn/flask-check(inspect my friend's image)
+![image](https://github.com/user-attachments/assets/7c96e562-a301-4b0f-80f0-4a1dcf352393)
+
+## 20.docker exec -it 7e8257a56bb2 /bin/bash(execute it into the container)
+## 21.exit (to exit from the contain)
+![image](https://github.com/user-attachments/assets/0c342fa5-b5fd-40c1-9a6b-fa1ed142a8a0)
+
+
+## 22.docker save -o nginx.tar nginx(to save a tar file)
+![image](https://github.com/user-attachments/assets/ebf06831-b86f-44e5-8d0a-94249919b517)
+
+## 23.docker load -i nginx.tar(to load the tar file)
+![image](https://github.com/user-attachments/assets/5ee42a96-cd17-4cbe-9e72-e69cd968d534
+
+## 24.docker rename blissful_khorana raavana
+![image](https://github.com/user-attachments/assets/6c429110-e605-418a-9883-4f4b1919b91e)
+
+## 25.docker history ashwinnn/flask-check(command to check the history of the image)
+![image](https://github.com/user-attachments/assets/1b79639e-33f3-4e32-bbe2-899665af9649)
 
 
 
