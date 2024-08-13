@@ -101,6 +101,16 @@ Welcome to the 7376221CS299_22AM0XG wiki!
 ## 25.docker history ashwinnn/flask-check(command to check the history of the image)
 ![image](https://github.com/user-attachments/assets/1b79639e-33f3-4e32-bbe2-899665af9649)
 
+DOCKER PULL : 
+I have pulled mokesh express image
+![image](https://github.com/user-attachments/assets/47114b55-1491-4c6d-a1e9-484cfadd37fb)
+
+
+
+3 DOCKERIZING THE MACHINE LEARNING MODEL : 
+![image](https://github.com/user-attachments/assets/2e42f48c-eef2-4bb1-a577-6e26c7767af6)
+![image](https://github.com/user-attachments/assets/ee76b131-5c35-42f0-912c-04771c2c5830)
+![image](https://github.com/user-attachments/assets/900fcc4c-265f-4fcc-8002-4b59c18c6b17)
 
 
 
