@@ -109,7 +109,7 @@ I have pulled mokesh express image
 
 3 DOCKERIZING THE MACHINE LEARNING MODEL : 
 ![image](https://github.com/user-attachments/assets/73cadc25-fae5-4282-b832-4bff152bb57b)
-![image](https://github.com/user-attachments/assets/f1ded27d-c3cf-4be8-86ac-eb99c7430d04)
+![image](https://github.com/user-attachments/assets/d112e2ba-5075-4712-bab9-5cf44172fc94)
 
 
 ![image](https://github.com/user-attachments/assets/2e42f48c-eef2-4bb1-a577-6e26c7767af6)
